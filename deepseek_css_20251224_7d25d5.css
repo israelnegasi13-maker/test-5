@@ -1,0 +1,62 @@
+/* Auto controls styling */
+.auto-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+}
+
+.speed-control {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.speed-control label {
+    font-weight: bold;
+    color: #6a89cc;
+}
+
+#speedSlider {
+    flex: 1;
+    height: 8px;
+    -webkit-appearance: none;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    outline: none;
+}
+
+#speedSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #38ef7d;
+    cursor: pointer;
+}
+
+#speedValue {
+    font-weight: bold;
+    color: #38ef7d;
+    min-width: 30px;
+}
+
+.auto-btn {
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+    color: white;
+    padding: 12px;
+}
+
+.auto-btn.stop {
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+}
+
+/* Update host panel header */
+.host-panel h2::after {
+    content: " (Auto-Caller)";
+    font-size: 1rem;
+    color: #38ef7d;
+}

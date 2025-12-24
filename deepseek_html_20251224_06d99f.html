@@ -1,0 +1,16 @@
+<!-- In the controls div, REMOVE this button: -->
+<!-- <button id="callNumberBtn" class="btn call-btn">
+    <i class="fas fa-bullhorn"></i> Call Next Number
+</button> -->
+
+<!-- And replace it with this automatic control: -->
+<div class="auto-controls">
+    <div class="speed-control">
+        <label for="speedSlider"><i class="fas fa-tachometer-alt"></i> Call Speed:</label>
+        <input type="range" id="speedSlider" min="1" max="10" value="5">
+        <span id="speedValue">5</span>
+    </div>
+    <button id="autoToggleBtn" class="btn auto-btn">
+        <i class="fas fa-play"></i> Start Auto-Call
+    </button>
+</div>
